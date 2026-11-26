@@ -35,3 +35,16 @@ The two versions differ only in form factor and connector choices.
 </p>
 
 
+## NinjaSim CDT Breakout Board
+Replacements for the stock POGO boards on the VPC CDT Aeromax flight stick.
+See [`NinjaSim-CDT`](https://github.com/ninjanymo/ninjasim-cdt).
+
+Adds ESD protection for worry-free tinkering as the CDT Aeromax does not implement any.
+
+V1 keeps the POGO pads while adding holes for easier soldering. V2 replaces interface with JST ZH-series connector.
+
+### `hw/nsim-cdt-bob-v1`
+<p align="center">
+  <img src="hw/nsim-cdt-bob-v1/docs/nsim-cdt-bob-v1_top.png" width="30%" alt="Before">
+  <img src="hw/nsim-cdt-bob-v1/docs/nsim-cdt-bob-v1_bottom.png" width="30%" alt="After">
+</p>
