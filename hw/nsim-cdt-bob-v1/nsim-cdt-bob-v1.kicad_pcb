@@ -9,7 +9,7 @@
 	(paper "A5")
 	(title_block
 		(title "NinjaSim CDT Breakout Board")
-		(date "2026-11-13")
+		(date "2026-11-26")
 		(rev "v1")
 	)
 	(layers
@@ -191,7 +191,7 @@
 		)
 		(path "/c8c5bf98-d733-4003-b8cb-070ce1554b33")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -303,7 +303,7 @@
 		)
 		(path "/7cbb7e5a-7376-4883-9134-d44d1e6f450c")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -568,7 +568,7 @@
 		)
 		(path "/999745cc-0fb7-468d-986f-45305c8fb119")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1229,7 +1229,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/BTN")
+			(net "/BDAT")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "85dc786b-1ebc-42e7-8d53-8a3f9dc1c2b5")
@@ -1501,7 +1501,7 @@
 		)
 		(path "/45129629-ab10-4136-9520-469f07b90db6")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2162,7 +2162,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/SCLK")
+			(net "/CLK")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "9c07c3e8-540b-4658-816b-d3c2c24b1ad8")
@@ -2464,7 +2464,7 @@
 		)
 		(path "/45463033-2126-456c-b659-30511e1b920a")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2545,7 +2545,7 @@
 			(size 0.6 0.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
-			(net "/SCLK")
+			(net "/CLK")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(solder_mask_margin 0.05)
@@ -2806,7 +2806,7 @@
 		)
 		(path "/5a1a4de3-b82d-49ef-ac57-a780ee82c64d")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3135,7 +3135,7 @@
 		)
 		(path "/103c8617-4da1-4955-b29b-a1934b4c38f2")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3534,7 +3534,7 @@
 			(size 0.6 1.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
-			(net "/SCLK")
+			(net "/CLK")
 			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "01732af6-f17d-401f-9d22-dabc9e5d4fd1")
@@ -3564,7 +3564,7 @@
 			(size 0.6 1.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
-			(net "/BTN")
+			(net "/BDAT")
 			(pinfunction "6_6")
 			(pintype "passive")
 			(uuid "d41641cc-7926-4400-87d3-d64218e30d0a")
@@ -3865,7 +3865,7 @@
 		)
 		(path "/db5b49f0-8dfd-436b-9444-f2f0a26e27fe")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4207,7 +4207,7 @@
 		)
 		(path "/399bb56c-1d03-414f-92f4-5c580f4b087a")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4288,7 +4288,7 @@
 			(size 0.6 0.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
-			(net "/BTN")
+			(net "/BDAT")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(solder_mask_margin 0.05)
@@ -4549,7 +4549,7 @@
 		)
 		(path "/35868ca3-788d-4983-bbf3-f42ea0ec3e4f")
 		(sheetname "/")
-		(sheetfile "nsim-cdt-bob_v1.kicad_sch")
+		(sheetfile "nsim-cdt-bob-v1.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5053,7 +5053,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "CDAT"
+	(gr_text "BDAT"
 		(at 82.05 44.85 45)
 		(layer "F.SilkS")
 		(uuid "55fbdfe8-a9d9-484a-bc09-8ff383cf8f34")
@@ -5711,7 +5711,7 @@
 		(end 81.95 45.95)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/BTN")
+		(net "/BDAT")
 		(uuid "737f373e-b23b-4040-a2e5-5e83f1084709")
 	)
 	(segment
@@ -5719,7 +5719,7 @@
 		(end 78.625 45.95)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/BTN")
+		(net "/BDAT")
 		(uuid "8aefd40a-4a25-4b02-87a4-39e43343d261")
 	)
 	(segment
@@ -5727,7 +5727,7 @@
 		(end 78.625 45.375)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/BTN")
+		(net "/BDAT")
 		(uuid "df59521f-9731-46e5-af09-089ec5989723")
 	)
 	(segment
@@ -5823,7 +5823,7 @@
 		(end 74.875 45.375)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/SCLK")
+		(net "/CLK")
 		(uuid "23ea8dc0-3b6f-4c78-9b18-1b214be690eb")
 	)
 	(segment
@@ -5831,7 +5831,7 @@
 		(end 73.755 48.75)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/SCLK")
+		(net "/CLK")
 		(uuid "93ce3776-404d-438f-a403-c8c17a2df3db")
 	)
 	(segment
@@ -5839,7 +5839,7 @@
 		(end 74.1 47.85)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/SCLK")
+		(net "/CLK")
 		(uuid "a4a7d7f9-c1bf-4dc8-9e73-cfcbfc9485d0")
 	)
 	(segment
@@ -5847,7 +5847,7 @@
 		(end 74.3 45.95)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "/SCLK")
+		(net "/CLK")
 		(uuid "bdecc29a-943c-4270-be5f-31555828fcdd")
 	)
 	(zone
@@ -6161,7 +6161,7 @@
 		)
 	)
 	(zone
-		(net "/BTN")
+		(net "/BDAT")
 		(layer "F.Cu")
 		(uuid "b2c059b0-f9eb-470e-b219-1e5f8cae65eb")
 		(hatch none 0.5)
@@ -6194,7 +6194,7 @@
 		)
 	)
 	(zone
-		(net "/SCLK")
+		(net "/CLK")
 		(layer "F.Cu")
 		(uuid "e2d54205-8e19-452d-92ef-89870c7b8516")
 		(hatch none 0.5)
