@@ -24,14 +24,14 @@ The two versions differ only in form factor and connector choices.
 
 ### `hw/nsim-lpb-v1`
 <p align="center">
-  <img src="docs/images/nsim-lpb-v1_top.png" width="45%" alt="Before">
-  <img src="docs/images/nsim-lpb-v1_bot.png" width="43%" alt="After">
+  <img src="hw/nsim-lpb-v1/docs/nsim-lpb-v1_top.png" width="45%" alt="Before">
+  <img src="hw/nsim-lpb-v1/docs/nsim-lpb-v1_bottom.png" width="45%" alt="After">
 </p>
 
 ### `hw/nsim-lpb-v2`
 <p align="center">
-  <img src="docs/images/nsim-lpb-v2_top.png" width="36%" alt="Before">
-  <img src="docs/images/nsim-lpb-v2_bot.png" width="35.7%" alt="After">
+  <img src="hw/nsim-lpb-v2/docs/nsim-lpb-v2_top.png" width="36%" alt="Before">
+  <img src="hw/nsim-lpb-v2/docs/nsim-lpb-v2_bottom.png" width="36%" alt="After">
 </p>
 
 
