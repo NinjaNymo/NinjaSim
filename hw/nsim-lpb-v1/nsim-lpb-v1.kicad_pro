@@ -567,7 +567,7 @@
       "netlist": "",
       "plot": "gerber",
       "specctra_dsn": "",
-      "step": "nsim_lpb.step",
+      "step": "nsim-lpb-v1.step",
       "vrml": ""
     },
     "page_layout_descr_file": "kicad-embed://ninja_eng.kicad_wks"
