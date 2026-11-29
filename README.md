@@ -48,3 +48,9 @@ V1 keeps the POGO pads while adding holes for easier soldering. V2 replaces inte
   <img src="hw/nsim-cdt-bob-v1/docs/nsim-cdt-bob-v1_top.png" width="30%" alt="Before">
   <img src="hw/nsim-cdt-bob-v1/docs/nsim-cdt-bob-v1_bottom.png" width="30%" alt="After">
 </p>
+
+### `hw/nsim-cdt-bob-v2`
+<p align="center">
+  <img src="hw/nsim-cdt-bob-v2/docs/nsim-cdt-bob-v2_top.png" width="30%" alt="Before">
+  <img src="hw/nsim-cdt-bob-v2/docs/nsim-cdt-bob-v2_bottom.png" width="30%" alt="After">
+</p>
