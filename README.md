@@ -54,3 +54,12 @@ V1 keeps the POGO pads while adding holes for easier soldering. V2 replaces inte
   <img src="hw/nsim-cdt-bob-v2/docs/nsim-cdt-bob-v2_top.png" width="30%" alt="Before">
   <img src="hw/nsim-cdt-bob-v2/docs/nsim-cdt-bob-v2_bottom.png" width="30%" alt="After">
 </p>
+
+## NinjaSim X27.168 Driver Board
+A TI DRV8833 based driver board for the Juken Swiss Tech X27.168 bi-polar stepper motor.
+
+### `hw/nsim-xdb-v1`
+<p align="center">
+  <img src="hw/nsim-xdb-v1/docs/nsim-xdb-v1_top.png" width="30%" alt="Before">
+  <img src="hw/nsim-xdb-v1/docs/nsim-xdb-v1_bottom.png" width="30%" alt="After">
+</p>
